@@ -1,0 +1,10 @@
+<SpaceSystem name="Demo">
+    <TelemetryMetaData>
+        <ParameterTypeSet>
+            <ParameterType name="temperature_t"/>
+        </ParameterTypeSet>
+        <ParameterSet>
+            <Parameter name="temp_sensor"/>
+        </ParameterSet>
+    </TelemetryMetaData>
+</SpaceSystem>
