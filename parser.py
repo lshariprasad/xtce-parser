@@ -4,11 +4,17 @@ def parse_xtce(file):
     tree = ET.parse(file)
     root = tree.getroot()
 
-    print("Root:", root.tag)
+    data = {
+        "parameters": []
+    }
 
     for param in root.findall(".//Parameter"):
         name = param.get("name")
-        print("Parameter:", name)
+        data["parameters"].append(name)
+
+    return data
+
 
 if __name__ == "__main__":
-    parse_xtce("sample.xml")
+    result = parse_xtce("sample.xml")
+    print("Parsed Data:", result)
