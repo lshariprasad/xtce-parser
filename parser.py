@@ -10,7 +10,8 @@ def parse_xtce(file):
 
     for param in root.findall(".//Parameter"):
         name = param.get("name")
-        data["parameters"].append(name)
+        if name:
+            data["parameters"].append(name)
 
     return data
 
