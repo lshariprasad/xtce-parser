@@ -8,6 +8,7 @@ def parse_xtce(file):
         "parameters": []
     }
 
+    
     for param in root.findall(".//Parameter"):
         name = param.get("name")
         if name:
@@ -19,3 +20,7 @@ def parse_xtce(file):
 if __name__ == "__main__":
     result = parse_xtce("sample.xml")
     print("Parsed Data:", result)
+
+
+
+
